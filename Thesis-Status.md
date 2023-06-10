@@ -10,4 +10,3 @@
 || Concept Paper  | Quality Assurance/Check | To Do                     | Initial Draft Estimation Completion - 28th May         |Not Ready for Approval|
 
 ## Link to Concept Paper : [Download Here](https://docs.google.com/document/d/1Z33YUBPOa7lOYJlPCtapLCBoRY8nRGyX/edit?usp=sharing&ouid=101176638744419518525&rtpof=true&sd=true)
-## Comments or Escalations (if any?) : :email: abhisekmisra@gmail.com or whatsapp me :smiley:
